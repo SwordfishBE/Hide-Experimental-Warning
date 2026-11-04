@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "hide_experimental_warning",
+  "version": "${version}",
+  "name": "Hide Experimental Warning",
+  "description": "Hides experimental world creation and loading warnings and the experimental indicator in the world list. No Collective required.",
+  "authors": ["SwordfishBE"],
+  "contact": {
+    "homepage": "https://github.com/SwordfishBE/Hide-Experimental-Warning",
+    "sources": "https://github.com/SwordfishBE/Hide-Experimental-Warning",
+    "email": "swordfishbe@locutus.net"
+  },
+  "license": "AGPL-3.0",
+  "icon": "assets/hide_experimental_warning/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["net.hide_experimental_warning.HideExperimentalWarning"]
+  },
+  "mixins": ["hide_experimental_warning.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.4-alpha.7",
+    "java": ">=25"
+  }
+}

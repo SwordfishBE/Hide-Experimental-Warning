@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "hide_experimental_warning-test",
+  "version": "1.0.0",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-client-gametest": ["net.hide_experimental_warning.WarningClientTest"]
+  },
+  "mixins": ["hide_experimental_warning.test.mixins.json"]
+}

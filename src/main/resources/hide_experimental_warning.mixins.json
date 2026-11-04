@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "net.hide_experimental_warning.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["WorldOpenFlowsMixin", "LevelSummaryMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "net.hide_experimental_warning.testmixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["LoadingBoundaryMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
