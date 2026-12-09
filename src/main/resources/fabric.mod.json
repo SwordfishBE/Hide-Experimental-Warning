@@ -19,7 +19,7 @@
   "mixins": ["hide_experimental_warning.mixins.json"],
   "depends": {
     "fabricloader": ">=0.20.1",
-    "minecraft": "26.4-alpha.7",
+    "minecraft": ">=26.4-alpha.8 <=26.4",
     "java": ">=25"
   }
 }
